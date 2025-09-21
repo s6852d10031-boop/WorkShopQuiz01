@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        height: 100vh;
+        border: 5px solid #c1e499;
+        border-radius: 5px;
+        background-color: #c1e499;
+        padding: 0rem;
+        display: grid;      
+        grid-template-columns: 2fr 2fr 2fr 2fr;
+        grid-template-rows: 60px 115px 115px 115px 150px 100px 100px 110px 110px 60px;
+        grid-template-areas:
+            "box1 box1 box1 box1"
+            "box2 box2 box2 box2"
+            "box2 box2 box2 box2"
+            "box2 box2 box2 box2"
+            "box3 box4 box5 box6"
+            "box7 box7 box8 box8"
+            "box7 box7 box8 box8"
+            "box9 box9 box9 box9"
+            "box9 box9 box9 box9"
+            "box10 box10 box10 box10";
+      }
+      .container div {
+        border: 5px solid #c1e499;
+        /* border-radius: 5px; */
+        padding: 1em;
+        color: #c1e499;
+        font-weight: bold;
+      }
+      .box1 {
+        background-color: #6aa2c7;
+        grid-area: box1;
+      }
+      .box2 {
+        background-color: #207096;
+        grid-area: box2;
+      }
+      .box3 {
+        background-color: #5945a3;
+        grid-area: box3;
+      }
+      .box4 {
+        background-color: #7147a7;
+        grid-area: box4;
+      }
+      .box5 {
+        background-color: #c8d83b;
+        grid-area: box5;
+      }
+      .box6 {
+        background-color: #eb1919;
+        grid-area: box6;
+      }
+      .box7 {
+        background-color: #d48816;
+        grid-area: box7;
+      }
+      .box8 {
+        background-color: #be397c;
+        grid-area: box8;
+      }
+      .box9 {
+        background-color: #ca0b4a;
+        grid-area: box9;
+      }
+      .box10 {
+        background-color: #0a82d1;
+        grid-area: box10;
+      }
+      img{
+        width: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box1"></div>
+      <div class="box2"></div>
+      <div class="box3"></div>
+      <div class="box4"></div>
+      <div class="box5"></div>
+      <div class="box6"></div>
+      <div class="box7"></div>
+      <div class="box8"></div>
+      <div class="box9"></div>
+      <div class="box10"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        height: 100vh;
+        border: 2px solid #c1e499;
+        border-radius: 5px;
+        background-color: #c1e499;
+        padding: 0rem;
+        display: grid;      
+        grid-template-columns: 150px 1fr 1fr 1fr;
+        grid-template-rows: 30px 120px 100px 100px 100px;
+        grid-template-areas:
+            "box1 box1 box1 box1"
+            "box2 box3 box3 box3"
+            "box2 box4 box5 box6"
+            "box2 box4 box5 box6"
+            "box2 box7 box7 box7";
+      }
+      .container div {
+        border: 2px solid #c1e499;
+        /* border-radius: 5px; */
+        padding: 1em;
+        color: #c1e499;
+        font-weight: bold;
+      }
+      .box1 {
+        background-color: #33ffcc;
+        grid-area: box1;
+      }
+      .box2 {
+        background-color: #c35cff;
+        grid-area: box2;
+      }
+      .box3 {
+        background-color: #5d8fee;
+        grid-area: box3;
+      }
+      .box4 {
+        background-color: #e45b9f;
+        grid-area: box4;
+      }
+      .box5 {
+        background-color: #5760e2;
+        grid-area: box5;
+      }
+      .box6 {
+        background-color: #b43046;
+        grid-area: box6;
+      }
+      .box7 {
+        background-color: #67b7d6;
+        grid-area: box7;
+      }
+      img{
+        width: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box1"></div>
+      <div class="box2"></div>
+      <div class="box3"></div>
+      <div class="box4"></div>
+      <div class="box5"></div>
+      <div class="box6"></div>
+      <div class="box7"></div>
+    </div>
+  </body>
+</html>
